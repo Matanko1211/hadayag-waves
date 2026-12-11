@@ -1,0 +1,9 @@
+[
+  { "id": "tel-baruch", "lat": 32.122, "lon": 34.783 },
+  { "id": "batyam-sela", "lat": 32.022, "lon": 34.739 },
+  { "id": "herzliya-marina", "lat": 32.162, "lon": 34.795 },
+  { "id": "sidna-ali", "lat": 32.188, "lon": 34.806 },
+  { "id": "palmachim", "lat": 31.926, "lon": 34.697 },
+  { "id": "bat-galim", "lat": 32.836, "lon": 34.98 },
+  { "id": "shavei-tzion", "lat": 32.983, "lon": 35.082 }
+]
